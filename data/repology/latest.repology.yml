@@ -1,3 +1,94 @@
+- repo: scoop
+  subrepo: extras
+  binname: so
+  visiblename: so
+  version: 0.4.9
+  origversion: null
+  status: outdated
+  licenses:
+    - MIT
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: so
+  binname: so
+  visiblename: so
+  version: 0.4.10
+  origversion: 0.4.10_1
+  status: newest
+  summary: Terminal interface for Stack Overflow
+  maintainers:
+    - benalb@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: so
+  visiblename: so
+  version: 0.4.10
+  origversion: null
+  status: newest
+  summary: TUI to StackExchange network
+  maintainers:
+    - unsolvedcypher@github
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: so
+  visiblename: so
+  version: 0.4.10
+  origversion: null
+  status: newest
+  summary: TUI to StackExchange network
+  maintainers:
+    - unsolvedcypher@github
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: so
+  visiblename: so
+  version: 0.4.10
+  origversion: null
+  status: newest
+  summary: TUI to StackExchange network
+  maintainers:
+    - unsolvedcypher@github
+  licenses:
+    - MIT
+- repo: pkgsrc_2026_2
+  srcname: www/so
+  binname: so
+  visiblename: www/so
+  version: 0.4.10
+  origversion: null
+  status: newest
+  summary: Terminal interface for Stack Overflow
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+- repo: pkgsrc_2026_3
+  srcname: www/so
+  binname: so
+  visiblename: www/so
+  version: 0.4.10
+  origversion: null
+  status: newest
+  summary: Terminal interface for Stack Overflow
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+- repo: pkgsrc_current
+  srcname: www/so
+  binname: so
+  visiblename: www/so
+  version: 0.4.10
+  origversion: null
+  status: newest
+  summary: Terminal interface for Stack Overflow
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
 - repo: alpine_edge
   subrepo: testing
   srcname: so
@@ -132,85 +223,5 @@
   summary: TUI to StackExchange network
   maintainers:
     - unsolvedcypher@github
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
-  srcname: so
-  visiblename: so
-  version: 0.4.10
-  origversion: null
-  status: newest
-  summary: TUI to StackExchange network
-  maintainers:
-    - unsolvedcypher@github
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: so
-  visiblename: so
-  version: 0.4.10
-  origversion: null
-  status: newest
-  summary: TUI to StackExchange network
-  maintainers:
-    - unsolvedcypher@github
-  licenses:
-    - MIT
-- repo: pkgsrc_2026_2
-  srcname: www/so
-  binname: so
-  visiblename: www/so
-  version: 0.4.10
-  origversion: null
-  status: newest
-  summary: Terminal interface for Stack Overflow
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-- repo: pkgsrc_2026_3
-  srcname: www/so
-  binname: so
-  visiblename: www/so
-  version: 0.4.10
-  origversion: null
-  status: newest
-  summary: Terminal interface for Stack Overflow
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-- repo: pkgsrc_current
-  srcname: www/so
-  binname: so
-  visiblename: www/so
-  version: 0.4.10
-  origversion: null
-  status: newest
-  summary: Terminal interface for Stack Overflow
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-- repo: scoop
-  subrepo: extras
-  binname: so
-  visiblename: so
-  version: 0.4.9
-  origversion: null
-  status: outdated
-  licenses:
-    - MIT
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: so
-  binname: so
-  visiblename: so
-  version: 0.4.10
-  origversion: 0.4.10_1
-  status: newest
-  summary: Terminal interface for Stack Overflow
-  maintainers:
-    - benalb@gmail.com
   licenses:
     - MIT
