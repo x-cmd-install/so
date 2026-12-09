@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,423 · **Forks**: 48 · **Open issues**: 26 · **Contributors**: 9
+- **Stars**: 1,422 · **Forks**: 48 · **Open issues**: 26 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 0 | 1 | 4 | 0 | 2 | 1 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 0 | 1 | 4 | 0 | 2 | 1 |
 
 ## Release assets
 
@@ -75,17 +75,6 @@ Lowest-scoring checks:
 | [so-x86_64-unknown-linux-gnu.tar.gz](https://github.com/samtay/so/releases/download/v0.4.10/so-x86_64-unknown-linux-gnu.tar.gz) | 6.0 MiB | `native/linux/x64/glibc` |
 | [so-x86_64-unknown-linux-musl.tar.gz](https://github.com/samtay/so/releases/download/v0.4.10/so-x86_64-unknown-linux-musl.tar.gz) | 6.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/so). **15** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.4.10` | ✅ latest |
-| Nix unstable | `0.4.10` | ✅ latest |
-| Void | `0.4.10` | ✅ latest |
-| Alpine edge | `0.4.10` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for so lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `so` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +84,4 @@ Install metadata for so lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:06:36Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:50:34Z._
