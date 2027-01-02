@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-06 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last720d | 2025-01-11 | 0 | 1 | 4 | 0 | 2 | 1 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-07 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last720d | 2025-01-12 | 0 | 1 | 4 | 0 | 2 | 1 |
 
 ## Release assets
 
@@ -75,6 +75,17 @@ Lowest-scoring checks:
 | [so-x86_64-unknown-linux-gnu.tar.gz](https://github.com/samtay/so/releases/download/v0.4.10/so-x86_64-unknown-linux-gnu.tar.gz) | 6.0 MiB | `native/linux/x64/glibc` |
 | [so-x86_64-unknown-linux-musl.tar.gz](https://github.com/samtay/so/releases/download/v0.4.10/so-x86_64-unknown-linux-musl.tar.gz) | 6.0 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **23** distros on [repology.org](https://repology.org/project/so). **16** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.4.10` | ✅ latest |
+| Nix unstable | `0.4.10` | ✅ latest |
+| Void | `0.4.10` | ✅ latest |
+| Alpine edge | `0.4.10` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for so lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `so` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +95,4 @@ Install metadata for so lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:15:53Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:47:02Z._
